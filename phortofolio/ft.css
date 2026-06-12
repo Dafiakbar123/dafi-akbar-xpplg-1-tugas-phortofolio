@@ -1,0 +1,99 @@
+*,
+html {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: rgb(28, 13, 145);
+}
+
+.logo {
+  font-size: 38px;
+  color: rgb(1, 81, 254)54;
+  font-weight: 500;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.logo:hover {
+  color: white;
+  text-shadow: 0 0 30px white, 0 0 60px white;
+}
+
+nav {
+  background-color: rgb(31, 5, 125);
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+}
+nav ul {
+  display: flex;
+  align-items: center;
+  gap: 1rem 2rem;
+  list-style: none;
+  text-decoration: none;            
+}
+nav div img {
+  width: 50px;
+}
+nav ul li a {
+  text-decoration: none;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: rgb(255, 255, 252);
+  font-weight: 600;
+  padding: 8px 0;
+  transition: all;
+
+  transition-duration: 300ms;
+  border-bottom: 1px solid rgb(31, 5, 125);
+}
+nav ul li a:hover {
+  text-shadow: 0 0 30px white, 0 0 60px white;
+  border-bottom: 1px solid rgb(254, 254, 255);
+}
+
+.da{
+  color: aliceblue;
+}
+.fi{
+  color: cornflowerblue;
+}
+
+.semua {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  color: aliceblue;
+  gap: 5em;
+  padding: 4px 10% 0;
+  min-height: 75vh;
+}
+
+.utama {
+  margin: 20px 0 45px;
+  font-size: 20px;
+  margin-top: 100px;
+}
+.utama h3{
+  margin-top: 20px;
+  border-radius: 30px;
+  display: flex;
+  
+  border-bottom: 1px solid rgb(28, 13, 145);
+  transition-duration: 300ms;
+}
+.utama h3:hover{
+  text-shadow: 0 0 30px white, 0 0 60px white;
+  border-bottom: 1px solid rgb(28, 13, 145);
+}
+.poto img{
+  margin: 100px;
+  width: 250px;
+  border-radius: 80%;
+}
+.ha{
+  display: flex;  
+  padding: 20px;
+  gap: 3rem;
+
+}
